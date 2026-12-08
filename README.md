@@ -26,6 +26,7 @@ For example, the understanding score is based on the checklists
 - https://docs.google.com/spreadsheets/d/1Xt4NLJIjILTEXQOiBxQNN1izEGF-rvZt/edit?usp=sharing&ouid=104341429099946347621&rtpof=true&sd=true
 
 # 2026-12
+- [CLOVER: Closed-Loop Value Estimation & Ranking for End-to-End Autonomous Driving Planning](https://arxiv.org/pdf/2605.15120)
 - [PromptVFX: Text-Driven Fields for Open-World 3D Gaussian Animation](https://arxiv.org/pdf/2506.01091)
 - [Robust autonomy emerges from self-play](https://arxiv.org/pdf/2502.03349) <kbd>ICML 2025</kbd>
 
